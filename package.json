@@ -6,7 +6,7 @@
   "bugs": "https://github.com/kaidouji85/gbraver-burst-cli-v2/issues",
   "dependencies": {
     "@inquirer/select": "^7.0.1",
-    "gbraver-burst-core": "^1.45.0"
+    "gbraver-burst-core": "^1.46.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
