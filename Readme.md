@@ -13,6 +13,12 @@
 npm ci
 ```
 
+## 動かし方
+
+```bash
+npm start
+```
+
 ## 開発コマンド
 
 ```bash
@@ -30,10 +36,4 @@ npm run code-format-check
 
 # 型チェック
 npm run type-check
-```
-
-## 動かし方
-
-```bash
-npm start
 ```
