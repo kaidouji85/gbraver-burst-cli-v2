@@ -42,9 +42,7 @@ const battleSummary = (lastState: GameState) => {
     const prefix = player.playerId === lastState.activePlayerId ? "★" : " ";
     const name = `${player.armdozer.name}(${player.playerId})`;
     console.log(`${prefix} ${name}`);
-    console.log(
-      `    HP: ${player.armdozer.hp} Battery: ${player.armdozer.battery}`,
-    );
+    console.log(`    HP: ${player.armdozer.hp} Battery: ${player.armdozer.battery}`);
   });
 };
 
@@ -92,10 +90,8 @@ const commandSelect = async (
   let lastState = initialStateHistory.at(-1);
   while (lastState && lastState.effect.name === "InputCommand") {
     battleSummary(lastState);
-    const sortByPlayerId = (
-      a: { playerId: PlayerId },
-      b: { playerId: PlayerId },
-    ) => a.playerId.localeCompare(b.playerId);
+    const sortByPlayerId = (a: { playerId: PlayerId }, b: { playerId: PlayerId }) =>
+      a.playerId.localeCompare(b.playerId);
     const commands = Array.from(lastState.effect.players).sort(sortByPlayerId);
     const players = Array.from(lastState.players).sort(sortByPlayerId);
     const updatedStateHistory = core.progress([

@@ -1,42 +1,39 @@
 {
   "name": "gbraver-burst-cli-v2",
-  "description": "gbraver burst cli version 2",
   "version": "1.0.0",
-  "author": "Y.Takeuchi",
+  "description": "gbraver burst cli version 2",
+  "keywords": [
+    "cli",
+    "gbraver-burst"
+  ],
+  "homepage": "https://github.com/kaidouji85/gbraver-burst-cli-v2",
   "bugs": "https://github.com/kaidouji85/gbraver-burst-cli-v2/issues",
+  "license": "MIT",
+  "author": "Y.Takeuchi",
+  "repository": "https://github.com/kaidouji85/gbraver-burst-cli-v2",
+  "main": "index.js",
+  "scripts": {
+    "code-format": "oxfmt --write .",
+    "code-format-check": "oxfmt --check .",
+    "dependency-check": "depcruise src",
+    "lint": "oxlint .",
+    "lint-fix": "oxlint --fix .",
+    "start": "ts-node src/index.ts",
+    "type-check": "tsc --noEmit"
+  },
   "dependencies": {
     "@inquirer/select": "^7.0.1",
     "gbraver-burst-core": "^1.46.0"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
     "dependency-cruiser": "^18.9.1",
-    "eslint": "^10.17.0",
-    "eslint-plugin-simple-import-sort": "^14.0.0",
-    "prettier": "3.10.3",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript": "^6.0.3"
   },
   "engines": {
     "node": ">=20.x"
-  },
-  "homepage": "https://github.com/kaidouji85/gbraver-burst-cli-v2",
-  "keywords": [
-    "cli",
-    "gbraver-burst"
-  ],
-  "license": "MIT",
-  "main": "index.js",
-  "repository": "https://github.com/kaidouji85/gbraver-burst-cli-v2",
-  "scripts": {
-    "code-format": "prettier -w src",
-    "code-format-check": "prettier --check src",
-    "dependency-check": "depcruise src",
-    "lint": "eslint --max-warnings 0 src",
-    "lint-fix": "eslint --max-warnings 0  --fix src",
-    "start": "ts-node src/index.ts",
-    "type-check": "tsc --noEmit"
   }
 }
