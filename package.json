@@ -18,7 +18,7 @@
     "dependency-check": "depcruise src",
     "lint": "oxlint .",
     "lint-fix": "oxlint --fix .",
-    "start": "ts-node src/index.ts",
+    "start": "tsx src/index.ts",
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
@@ -30,7 +30,7 @@
     "dependency-cruiser": "^18.9.1",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
-    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   },
   "engines": {
