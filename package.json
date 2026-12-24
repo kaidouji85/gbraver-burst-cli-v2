@@ -18,20 +18,20 @@
     "dependency-check": "depcruise src",
     "lint": "oxlint .",
     "lint-fix": "oxlint --fix .",
-    "start": "ts-node src/index.ts",
+    "start": "tsx src/index.ts",
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@inquirer/select": "^7.0.1",
-    "gbraver-burst-core": "^1.46.0"
+    "@inquirer/select": "^7.0.2",
+    "gbraver-burst-core": "^2.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "dependency-cruiser": "^18.9.1",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
-    "ts-node": "^10.9.2",
-    "typescript": "^6.0.3"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=20.x"
